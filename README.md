@@ -53,7 +53,7 @@ View basic computer information:
 
 ## Preview
 
-Application screenshot will be added soon.
+<img src="preview.png" width="700">
 
 
 ## Installation
