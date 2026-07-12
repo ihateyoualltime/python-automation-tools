@@ -1,77 +1,138 @@
 # ~/ihateyoualltime Tools
 
+Windows automation toolkit built with Python.
 
-<img src="screenshots/app-preview.png" width="600">
-
-
-A modern Python automation toolkit designed for everyday tasks.
-
-Built with Python and a simple dark developer interface.
+A desktop application that combines useful utilities in one simple dark interface.
 
 
 ## Features
 
+### Temporary Cleaner
 
-### File Cleaner
+Clean unnecessary temporary files from Windows.
 
-Removes unnecessary temporary files and helps keep your system clean.
+- Removes temporary data
+- Fast execution
+- Simple one-click usage
 
 
 ### Password Generator
 
-Creates secure passwords with:
+Generate secure random passwords.
 
-- Custom length
 - Uppercase letters
 - Numbers
-- Special characters
+- Symbols
+- Copy generated password
 
 
 ### File Organizer
 
-Automatically sorts files into categories:
+Automatically organize files into folders.
+
+Supported categories:
 
 - Images
 - Videos
 - Music
 - Documents
 - Archives
+- Other files
 
 
 ### System Information
 
-Displays:
+View basic computer information:
 
-- Operating System
-- CPU information
-- RAM
-- IP address
+- Operating system
+- Processor
+- RAM usage
 - Python version
+- IP address
 
 
+## Preview
 
-## Application Preview
-
-
-The application uses a minimal dark interface inspired by modern developer tools.
-
-
-
-## Technologies
-
-
-- Python
-- Tkinter
-- Psutil
-- Automation
-
+Application screenshot will be added soon.
 
 
 ## Installation
 
 
-Clone the repository:
+### Download
 
+Go to the Releases section and download:
+
+```
+ihateyoualltime-tools.exe
+```
+
+Run the application.
+
+
+### Run from Source
+
+
+Requirements:
+
+```
+Python 3.10+
+```
+
+
+Install dependencies:
 
 ```bash
-git clone https://github.com/ihateyoualltime/python-automation-tools.git
+pip install -r requirements.txt
+```
+
+
+Start application:
+
+```bash
+python main.py
+```
+
+
+## Technologies
+
+Built with:
+
+- Python
+- Tkinter
+- Psutil
+- PyInstaller
+
+
+## Project Structure
+
+```
+python-automation-tools/
+
+├── app.py
+├── main.py
+├── requirements.txt
+│
+└── tools/
+    ├── cleaner.py
+    ├── password_generator.py
+    ├── file_organizer.py
+    └── system_info.py
+```
+
+
+## Developer
+
+GitHub:
+
+https://github.com/ihateyoualltime
+
+
+Telegram:
+
+@hateyoualltime
+
+
+## License
+
+MIT License
