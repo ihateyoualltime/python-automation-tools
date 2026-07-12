@@ -1,0 +1,58 @@
+# Python cache
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+
+# Virtual environments
+
+venv/
+env/
+.venv/
+
+
+
+# VS Code
+
+.vscode/
+
+
+
+# Build files
+
+build/
+dist/
+
+
+
+# PyInstaller
+
+*.spec
+
+
+
+# Executables
+
+*.exe
+
+
+
+# Logs
+
+*.log
+
+
+
+# Temporary files
+
+*.tmp
+*.temp
+
+
+
+# OS files
+
+.DS_Store
+Thumbs.db
