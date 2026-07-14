@@ -50,12 +50,6 @@ View basic computer information:
 - Python version
 - IP address
 
-
-## Preview
-
-<img src="preview.png" width="700">
-
-
 ## Installation
 
 
